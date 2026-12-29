@@ -465,6 +465,8 @@ function App() {
         keiko [at] kkoisland.com
         <br />
         Also known as Keiko Higuchi-Nishiyama in Japan.
+        <br />
+        This site uses Google Analytics.
       </footer>
     </div>
   );
